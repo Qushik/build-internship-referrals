@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Internship Referrals"
+  short_description: "Score, automate, and track referral relationships"
+  default_prompt: "Use $build-internship-referrals to assess this contact, prepare the right outreach, and update my referral tracker."
